@@ -1,1 +1,1 @@
-Welcome to the koompi-enterprise wiki!
+KOOMPI ENTERPRISE
