@@ -11,5 +11,5 @@ v 0.3
 
 v 0.4
 * Have a small ISO server for koompi enterprise
-* Disk Quota (Limit amount of disk usage for user and group)
+* Disk Quota (Limit amount of disk usage for user)
 
