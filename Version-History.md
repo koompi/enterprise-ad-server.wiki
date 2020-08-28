@@ -10,5 +10,6 @@ v 0.3
 * Can create many user in the same time.
 
 v 0.4
-* 
+* Have a small ISO server for koompi enterprise
+* Disk Quota (Limit amount of disk usage for user and group)
 
