@@ -15,3 +15,8 @@ v 0.4
 * Have a small ISO server for koompi enterprise
 * Disk Quota (Limit amount of disk usage for user)
 
+v 0.5.0
+* Fix error syntax on samba
+* Fix pam.d authentication
+* Update user management and setup script
+
